@@ -5,7 +5,7 @@
 #   cli      the operator command, e.g. `cli settings list`; also on the PATH
 # The scripts in dist/ (taxonomy-import, replay) run with `node dist/<name>.mjs`.
 
-FROM node:26.13.1-bookworm-slim AS base
+FROM node:26.14.0-bookworm-slim AS base
 ENV NEXT_TELEMETRY_DISABLED=1
 WORKDIR /app
 
